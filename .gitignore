@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+backup/
+snapshots/
+research_addon/
+*_backup.py
+*_before_*.py
+.env
+.env.*
+*.key
+*.pem
+output/
+data/
